@@ -27,8 +27,7 @@ context: |
   Project: OpenTofu/Terraform module that creates one Scaleway Managed
   Database (RDB) instance (PostgreSQL 11-17 or MySQL 8) with encryption at
   rest and automated backups on by default, and, on that instance, databases,
-  users, privileges, ACL rules, manual backups and read replicas. Published on
-  GitLab (leminnov/terraform/modules/scaleway-rdb); consumers pin a git tag
+  users, privileges, ACL rules, manual backups and read replicas. Published at https://github.com/tf-scaleway-modules/terraform-scaleway-rdb; consumers pin a git tag
   (?ref=vX.Y.Z). Apache-2.0. OpenSpec was adopted after the first releases:
   openspec/specs/ describes the contract as released.
 
