@@ -3,7 +3,7 @@
 ## Project
 OpenTofu (>= 1.11.0) and Terraform (>= 1.11.0) module: one Scaleway Managed Database (RDB) instance with its
 databases, users, privileges, ACL rules, manual backups and read replicas. Published
-on GitLab at `gitlab.com/leminnov/terraform/modules/scaleway-rdb`;
+at https://github.com/tf-scaleway-modules/terraform-scaleway-rdb (GitLab: read-only backup mirror);
 consumers pin a git tag. Planning uses OpenSpec (`openspec/`; `openspec/specs/` is
 the current contract). Engineering
 standards live in the `quality`, `repository` and `terraform` OpenSpec stores, the single

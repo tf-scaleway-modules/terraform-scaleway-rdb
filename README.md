@@ -642,7 +642,7 @@ Changes are planned with [OpenSpec](https://github.com/Fission-AI/OpenSpec): `op
    mise run spec-validate
    ```
 5. Pre-commit hooks will automatically run on commit
-6. Submit a merge request
+6. Open a pull request against `main`; the PR title must follow Conventional Commits, as it becomes the squash-merge commit subject listed in `CHANGELOG.md`.
 
 ## License
 
