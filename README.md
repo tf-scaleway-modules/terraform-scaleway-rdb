@@ -527,14 +527,14 @@ The module validates ACL rules to prevent accidental public exposure:
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.11.0 |
 | <a name="requirement_scaleway"></a> [scaleway](#requirement\_scaleway) | ~> 2.89 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_scaleway"></a> [scaleway](#provider\_scaleway) | ~> 2.89 |
 
 ## Modules
@@ -544,7 +544,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [scaleway_rdb_acl.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/rdb_acl) | resource |
 | [scaleway_rdb_database.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/rdb_database) | resource |
 | [scaleway_rdb_database_backup.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/rdb_database_backup) | resource |
@@ -557,7 +557,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_acl_rules"></a> [acl\_rules](#input\_acl\_rules) | Map of ACL rules that control which IPv4 addresses or CIDR ranges can connect to the instance, keyed by a stable reference. Each entry sets `ip` and `description`; `0.0.0.0/0` is rejected unless `allow_public_access` is `true`. See Input reference in the README for every attribute and the security notes. | <pre>map(object({<br/>    ip          = string<br/>    description = string<br/>  }))</pre> | `{}` | no |
 | <a name="input_admin_user"></a> [admin\_user](#input\_admin\_user) | Initial admin user created with the instance, with full administrative privileges: `name` and an optional `password_version` (default 1) that is bumped to apply a new `admin_user_password`. Set it together with `admin_user_password`, or leave both `null` to skip the initial admin user. See Input reference in the README for the naming rules. | <pre>object({<br/>    name             = string<br/>    password_version = optional(number, 1)<br/>  })</pre> | `null` | no |
 | <a name="input_admin_user_password"></a> [admin\_user\_password](#input\_admin\_user\_password) | Password of the initial admin user (`admin_user`), sent through the write-only `password_wo` argument so it never lands in the state or the plan (OpenTofu/Terraform 1.11 or later). Provide it from an ephemeral source or `TF_VAR_admin_user_password`; bump `admin_user.password_version` to apply a new value. See Input reference in the README for the password requirements. | `string` | `null` | no |
@@ -588,7 +588,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_acl_id"></a> [acl\_id](#output\_acl\_id) | The ID of the ACL resource, null when there are no acl\_rules. |
 | <a name="output_connection_host"></a> [connection\_host](#output\_connection\_host) | The IP address for database connections: the public endpoint, or the private network endpoint when there is none. |
 | <a name="output_connection_port"></a> [connection\_port](#output\_connection\_port) | The port for database connections: the public endpoint, or the private network endpoint when there is none. |
